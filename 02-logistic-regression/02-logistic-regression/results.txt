@@ -1,0 +1,19 @@
+Algorithm: Logistic Regression
+Dataset: Iris Dataset
+Classification: Binary Classification
+
+Training samples: 105
+Testing samples: 45
+
+Confusion Matrix:
+
+[[30  0]
+ [ 0 15]]
+
+Accuracy: 1.0
+Accuracy Percentage: 100%
+
+True Positives: 15
+True Negatives: 30
+False Positives: 0
+False Negatives: 0
