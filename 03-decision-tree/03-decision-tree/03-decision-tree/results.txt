@@ -1,0 +1,41 @@
+Algorithm: Decision Tree Classification
+Dataset: Wine Dataset
+
+Total Samples: 178
+Features: 13
+Classes: 3
+
+Training Samples: 124
+Testing Samples: 54
+
+Before Pruning
+------------------------
+Confusion Matrix:
+
+[[17  1  0]
+ [ 0 21  0]
+ [ 0  1 14]]
+
+Accuracy: 0.962963
+Accuracy Percentage: 96.30%
+Tree Depth: 4
+Leaf Nodes: 8
+
+After Pre-Pruning
+------------------------
+Maximum Depth: 3
+
+Confusion Matrix:
+
+[[17  1  0]
+ [ 0 21  0]
+ [ 0  1 14]]
+
+Accuracy: 0.962963
+Accuracy Percentage: 96.30%
+Tree Depth: 3
+Leaf Nodes: 7
+
+Conclusion:
+Pre-pruning reduced model complexity while
+maintaining the same test accuracy.
