@@ -1,0 +1,10 @@
+Simple Linear Regression | Synthetic study data
+Training samples: 24
+Test samples: 6
+Slope: 6.7877
+Intercept: 24.0313
+Test MAE: 1.4395
+Test RMSE: 1.8802
+Test R-squared: 0.9878
+Baseline test MAE: 14.0556
+Example prediction (6 study hours): 64.76
