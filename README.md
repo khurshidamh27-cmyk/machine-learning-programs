@@ -20,7 +20,7 @@ Intelligence, Machine Learning and computational research.
 
 | Algorithm | Status |
 |---|---|
-| Linear Regression | Planned |
+| [Linear Regression](01-linear-regression/) | Implemented and tested |
 | Logistic Regression | Planned |
 | Decision Tree | Planned |
 | Random Forest | Planned |
